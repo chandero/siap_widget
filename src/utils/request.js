@@ -8,7 +8,7 @@ const service = axios.create({
     '//' +
     window.location.host.split('/')[0].split(':')[0] +
     '/api', // api的base_url
-  /* baseURL: 'http://192.168.1.6:9091/api', */
+  /* baseURL: 'https://siap.iluminacionsanjuangiron.co/api', */
   timeout: 30000, // request timeout
   headers: {
     'Content-Type': 'application/json',

@@ -5,8 +5,8 @@
       barrio, la dirección o/y el código en caso de conocerlo. En la parte
       inferior encontrará los resultados de acuerdo con los filtros que utilizó.
       Una vez identifique la luminaria que desea reportar, haga clic en el botón
-      “Reportar daño”.
     </span>
+    <el-button class="button-color" style="cursor: text;">Reportar Daño</el-button>
     <div style="margin-top: 40px;"></div>
     <el-select
       v-model="barr_id"
@@ -57,10 +57,10 @@
       placeholder="Buscar Luminaria"
       v-model="aap_id"
       clearable
-      style="width: 200px;"
+      style="width: 90px;"
     >
     </el-input>
-    <el-button @click="handleChangeluminaria()"> Buscar </el-button>
+    <el-button class="button-color" @click="handleChangeluminaria()"> Buscar </el-button>
     <el-container>
       <GoogleMapLoader
         v-if="dataLoaded"
@@ -270,13 +270,13 @@ export default {
 </script>
 <style scoped>
 .button-color {
-  background-color: #e0a800;
+  background-color: #ffc107;
   color: black;
-  border-color: #e0a800;
+  border-color: #ffc107;
 }
-.button-color:hover {
+/* .button-color:hover {
   background-color: #cc9c0d;
   color: black;
   border-color: #cc9c0d;
-}
+} */
 </style>

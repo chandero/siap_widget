@@ -60,12 +60,12 @@ export default {
 </script>
 
 <style scoped>
-.container {
+/* .container {
   padding: 20px;
   overflow: scroll;
   height: 1024px !important;
   
-}
+} */
 
 .title {
   text-align: center;
@@ -77,13 +77,13 @@ export default {
 }
 
 .button-color {
-  background-color: #e0a800;
+  background-color: #ffc107;
   color: black;
-  border-color: #e0a800;
+  border-color: #ffc107;
 }
-.button-color:hover {
+/* .button-color:hover {
   background-color: #cc9c0d;
   color: black;
   border-color: #cc9c0d;
-}
+} */
 </style>
